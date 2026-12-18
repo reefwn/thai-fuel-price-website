@@ -3789,5 +3789,17 @@
       "diesel": 38.64,
       "diesel_b20": 32.2
     }
+  },
+  {
+    "date": "2026-12-18",
+    "prices": {
+      "gasoline_95": 47.68,
+      "gasohol_95": 38.19,
+      "gasohol_91": 37.82,
+      "gasohol_e20": 29.6,
+      "gasohol_e85": 31.38,
+      "diesel": 38.64,
+      "diesel_b20": 32.2
+    }
   }
 ]
